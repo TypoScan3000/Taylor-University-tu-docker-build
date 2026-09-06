@@ -14,7 +14,7 @@ For Microsoft VS Code, it is suggested to use the following extensions:
 ## Section 2: Build dotCMS Environment
 *More detailed information, please see [DotCMS Documentation](https://dotcms.com/docs/latest/getting-started-with-dotcms-in-docker-containers) about multiple container builds*
 
-1. **Get** latest dotCMS image for DockerHub
+1. **Get** latest dotCMS image from DockerHub
 ```
 docker-compose pull
 ```
@@ -23,7 +23,7 @@ docker-compose pull
 docker-compose up
 ```
 3. **Access** your local site at http://localhost:8080/.
-4. **Check** that everything is correct so far. You should see two containers running(application and database)
+4. **Check** that everything is correct so far. You should see two containers running (application and database)
 ```
 docker ps
 ```
